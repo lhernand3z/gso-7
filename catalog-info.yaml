@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: gso-7
+  description: test 7
+  annotations:
+    github.com/project-slug: lhernand3z/gso-7
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:lhernand3z
+  system: gso-software-factory
